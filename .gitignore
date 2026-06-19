@@ -61,3 +61,7 @@ temp/
 
 # generated files
 *.log
+next.config.ts
+package-lock.json
+package.json
+next.config.ts

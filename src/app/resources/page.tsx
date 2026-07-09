@@ -1,7 +1,11 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BookOpen, Calculator, ClipboardCheck, FileText, ShieldCheck, Users } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { createPageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = createPageMetadata("/resources");
 
 const resources = [
   { icon: ClipboardCheck, label: "Checklist", title: "Society software evaluation checklist", copy: "Questions committees should ask before selecting a platform.", href: "/contact" },

@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowRight, Check, CircleDollarSign, KeyRound, MessageSquareText, Scale, ShieldCheck, Sparkles } from "lucide-react";
+import { ArrowRight, Check, CircleDollarSign, KeyRound, MessageSquareText, Scale, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/lib/site";
 import { TiltCard } from "@/components/ui/tilt-card";

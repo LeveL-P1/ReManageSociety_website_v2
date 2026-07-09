@@ -26,7 +26,7 @@ files.forEach(file => {
                           .replace(/SmartSociety/g, 'ReManage Society')
                           .replace(/Smart Society Hub/gi, 'ReManage Society')
                           .replace(/Smart Society/gi, 'ReManage Society')
-                          .replace(/smartsocietyhub\.co/g, 'remanagesociety.com')
+                          .replace(/smartsocietyhub\.co/g, 'www.remanagesociety.in')
                           .replace(/smartsocietyhub/g, 'remanagesociety');
   if (content !== newContent) {
     fs.writeFileSync(file, newContent);

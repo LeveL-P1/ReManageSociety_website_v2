@@ -1,5 +1,9 @@
+import type { Metadata } from "next";
 import { Building2, Eye, HeartHandshake, ShieldCheck, Sparkles, Users } from "lucide-react";
 import { PublicContentPage } from "@/components/PublicContentPage";
+import { createPageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = createPageMetadata("/about");
 
 export default function AboutPage() {
   return <PublicContentPage eyebrow="About ReManage" title="Software should make community operations calmer." description="ReManage is being built for housing societies that want accountable workflows without noisy interfaces, opaque records, or unnecessary complexity." sections={[

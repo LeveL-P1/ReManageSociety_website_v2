@@ -1,5 +1,9 @@
+import type { Metadata } from "next";
 import { Bell, BookOpenCheck, CalendarDays, CircleDollarSign, FileCheck2, KeyRound, MessageSquareText, Users, Wrench } from "lucide-react";
 import { PublicContentPage } from "@/components/PublicContentPage";
+import { createPageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = createPageMetadata("/solutions");
 
 export default function SolutionsPage() {
   return <PublicContentPage eyebrow="Platform" title="Every essential workflow. One accountable system." description="ReManage connects the daily work of committees, residents, guards, and accountants without turning society management into a maze." sections={[

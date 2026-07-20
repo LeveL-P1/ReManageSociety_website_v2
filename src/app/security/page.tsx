@@ -1,5 +1,9 @@
+import type { Metadata } from "next";
 import { Database, Eye, FileClock, KeyRound, LockKeyhole, ShieldCheck } from "lucide-react";
 import { PublicContentPage } from "@/components/PublicContentPage";
+import { createPageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = createPageMetadata("/security");
 
 export default function SecurityPage() {
   return <PublicContentPage eyebrow="Security & privacy" title="Society data deserves careful boundaries." description="ReManage is designed around role-based access, accountable actions, and practical controls for sensitive resident, visitor, and financial information." sections={[

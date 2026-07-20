@@ -9,6 +9,21 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: path.resolve(__dirname),
   },
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [
+          {
+            type: "host",
+            value: "remanagesociety.in",
+          },
+        ],
+        destination: "https://www.remanagesociety.in/:path*",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

@@ -1,5 +1,9 @@
+import type { Metadata } from "next";
 import { ClipboardList, FileSpreadsheet, GraduationCap, Headphones, Rocket, SlidersHorizontal } from "lucide-react";
 import { PublicContentPage } from "@/components/PublicContentPage";
+import { createPageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = createPageMetadata("/implementation");
 
 export default function ImplementationPage() {
   return <PublicContentPage eyebrow="Implementation" title="Adoption is a workflow, not a download link." description="Move at a pace your committee and residents can support. Start with one priority, validate it, and expand deliberately." sections={[

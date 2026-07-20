@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { FinalCtaSection } from "@/components/sections/FinalCtaSection";
@@ -12,6 +13,9 @@ import { ResourcesSection } from "@/components/sections/ResourcesSection";
 import { TrustTickerSection } from "@/components/sections/TrustTickerSection";
 import { WhyUsSection } from "@/components/sections/WhyUsSection";
 import { LegalEdgeSection } from "@/components/sections/LegalEdgeSection";
+import { createPageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = createPageMetadata("/");
 
 export default function Home() {
   return (
